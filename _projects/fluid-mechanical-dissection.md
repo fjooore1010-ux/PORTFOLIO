@@ -37,14 +37,27 @@ My contributions included recording footage during the dissection and helping wi
 ### Learning Outcomes
 
 Through this project, I developed a better understanding of how pressure differences, air-fuel mixing, and fluid flow govern the operation of a two-stroke engine. The hands-on dissection allowed me to connect theoretical fluid mechanics concepts to an actual engineering system and strengthened my technical analysis, mechanical disassembly, and teamwork skills.
+
 ---
 
 ## Video Presentations
 
 ### 01 — Group Dissection
 
-[Watch Video 1 on YouTube](https://youtu.be/intWVWC71O0)
+<iframe width="100%" style="aspect-ratio: 16/9; border: 0; border-radius: 8px;"
+src="https://www.youtube.com/embed/intWVWC71O0"
+title="Group Dissection"
+allowfullscreen>
+</iframe>
+
+[Watch on YouTube](https://youtu.be/intWVWC71O0)
 
 ### 02 — Carburetor Analysis
 
-[Watch Video 2 on YouTube](https://youtu.be/NN051-J33M8)
+<iframe width="100%" style="aspect-ratio: 16/9; border: 0; border-radius: 8px;"
+src="https://www.youtube.com/embed/NN051-J33M8"
+title="Carburetor Analysis"
+allowfullscreen>
+</iframe>
+
+[Watch on YouTube](https://youtu.be/NN051-J33M8)
