@@ -36,6 +36,11 @@ My contributions included recording footage during the dissection and helping wi
 
 ---
 
+## Learning Outcomes
+
+Through this project, I developed a better understanding of how pressure differences, air-fuel mixing, and fluid flow govern the operation of a two-stroke engine. The hands-on dissection allowed me to connect theoretical fluid mechanics concepts to an actual engineering system and strengthened my technical analysis, mechanical disassembly, and teamwork skills.
+---
+
 ## Video Presentations
 
 ### 01 — Group Dissection
