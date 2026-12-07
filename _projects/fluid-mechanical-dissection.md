@@ -34,9 +34,7 @@ Our team consisted of five members: Arshi, Felicity, Emely, Lydia, and me, Fajr.
 
 My contributions included recording footage during the dissection and helping with the teardown of the larger components. I also worked on the final stages of the teardown, which involved removing the flywheel, piston, and bearings. Alongside the hands-on work, I helped connect what we learned about the carburetor to the rest of the engine, particularly how the air-fuel mixture moves into the cylinder, what happens inside the cylinder as the piston moves, and how the flywheel supports the engine’s rotation. I also put together the slides and presentation script for the carburetor section in our second video, covering slides 1–5.
 
----
-
-## Learning Outcomes
+### Learning Outcomes
 
 Through this project, I developed a better understanding of how pressure differences, air-fuel mixing, and fluid flow govern the operation of a two-stroke engine. The hands-on dissection allowed me to connect theoretical fluid mechanics concepts to an actual engineering system and strengthened my technical analysis, mechanical disassembly, and teamwork skills.
 ---
