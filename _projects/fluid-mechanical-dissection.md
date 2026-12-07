@@ -22,12 +22,12 @@ Our team consisted of five members: Arshi, Felicity, Emely, Lydia, and me, Fajr.
 
 My contributions included recording footage during the dissection and helping with the teardown of the larger components. I also worked on the final stages of the teardown, which involved removing the flywheel, piston, and bearings. Alongside the hands-on work, I helped connect what we learned about the carburetor to the rest of the engine, particularly how the air-fuel mixture moves into the cylinder, what happens inside the cylinder as the piston moves, and how the flywheel supports the engine’s rotation. I also put together the slides and presentation script for the carburetor section in our second video, covering slides 1–5.
 
-Video Presentations
+## Video Presentations
 
-Video 1
+**Video 1 – Group Dissection**
 
-Watch Video 1
+[Watch on YouTube](https://youtu.be/intWVWC71O0)
 
-Video 2
+**Video 2 – Carburetor Analysis**
 
-Watch Video 2
+[Watch on YouTube](https://youtu.be/NN051-J33M8)
